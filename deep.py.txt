@@ -1,0 +1,20 @@
+deep.py
+
+def universe(user_input):
+    if user_input == "42":
+        return "Yes"
+    elif user_input == "forty-two":
+        return "Yes"
+    elif user_input == "forty two":
+        return "Yes"
+    else:
+        return "No"
+
+
+user_input_text = input("What is the Answer to the Great Question of Life, the Universe and Everything? ")
+cleaned_input = user_input_text.lower().strip()
+print(universe(cleaned_input))
+
+
+
+
